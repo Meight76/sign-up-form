@@ -4,6 +4,7 @@
     --light-red: #ff2424;
     --dark-red: #a30000;
     --light-green: #87ff24;
+    --saturate-pink: #e0164f;
 }
 body {
     display: flex;
@@ -21,6 +22,23 @@ img {
     height: 100vh;
     width: min(30vw, 300px);
 }
+section.side-bar-img {
+    position: relative;
+
+    &::before {
+        position: absolute;
+        padding: 10px;
+        top: 0px;
+        content: "Welcome to my sign-up!";
+        color: var(--saturate-pink);
+        font-size: 25px;
+        font-weight: bold;
+        width: 100%;
+        height: 100px;
+        background-color: rgb(255 255 255 / 0.9);
+        z-index: 1;
+    }
+}
 form {
     display: flex;
     flex: 1;
@@ -28,7 +46,7 @@ form {
 }
 .introduction {
     line-height: 1.5;
-    margin-top: 60px;
+    margin-top: 50px;
     width: 50vw;
     padding: 0 0 0 30px;
     font-size: 15px;
