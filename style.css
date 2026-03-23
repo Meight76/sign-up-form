@@ -7,6 +7,9 @@ body {
     margin: 0;
     font-family: "Nunito", sans-serif;
 }
+main {
+    width: 100%;
+}
 * {
     font: inherit;
     box-sizing: border-box;
@@ -17,6 +20,7 @@ img {
 }
 form {
     display: flex;
+    flex: 1;
     flex-direction: column;
 }
 .introduction {
@@ -28,7 +32,7 @@ form {
 }
 .form-group {
     display: flex;
-    flex: 1;
+    flex: 1 0 auto;
     margin-top: 30px;
     width: 100%;
     flex-direction: column;
