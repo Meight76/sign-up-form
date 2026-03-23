@@ -27,6 +27,7 @@ form {
     flex-direction: column;
 }
 .introduction {
+    line-height: 1.5;
     margin-top: 60px;
     width: 50vw;
     padding: 0 0 0 30px;
