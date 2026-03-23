@@ -3,6 +3,7 @@
     --dark-gray: #515151;
     --light-red: #ff2424;
     --dark-red: #a30000;
+    --light-green: #87ff24;
 }
 body {
     display: flex;
@@ -78,8 +79,16 @@ form {
         gap: 10px;
 
         &::after {
-            content: "*"
+            content: "*";
         }
+    }
+
+    &:has(:user-invalid) label::after {
+        color: var(--light-red);
+    }
+
+    &:has(:user-valid) label::after {
+        color: var(--light-green);
     }
 }
 
@@ -113,9 +122,9 @@ button {
     }
 }
 input:user-invalid {
-    border-color: red;
+    border-color: var(--light-red);
 }
 
 input:user-valid {
-    border-color: green;
+    border-color: var(--light-green);
 }
