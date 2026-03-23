@@ -3,6 +3,9 @@ body {
     margin: 0;
     font-family: "Nunito", sans-serif;
 }
+* {
+    font: inherit;
+}
 img {
     height: 100vh;
     width: min(30vw, 300px);
@@ -15,6 +18,7 @@ img {
 .form-group {
     display: flex;
     flex-direction: column;
+    gap: 10px;
     padding: 10px 0 30px 30px;
     box-shadow: 0 0 10px rgb(0 0 0 / 0.2);
 }
@@ -27,4 +31,8 @@ img {
 .form-row {
     display: flex;
 
+}
+.input {
+    display: flex;
+    flex-direction: column;
 }
